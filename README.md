@@ -75,7 +75,13 @@ real, approved and available pets from PostgreSQL rather than fabricated data.
 </p>
 
 The assistant interprets lifestyle requests and recommends real, approved, and
-available pets from the platform rather than generating fictional listings.
+available pets from the platform rather than generating fictional listings. It
+also accepts a pet photo in the conversation, identifies visual characteristics,
+and suggests suitable available alternatives when an exact match is unavailable.
+
+<p align="center">
+  <img src="docs/screenshots/ai-image-upload.jpeg" alt="PetAdopt AI Assistant receiving a pet photo and recommending similar available cats" width="900">
+</p>
 
 ### Mobile experience
 
@@ -307,11 +313,14 @@ Prompts live in `ai/app/prompts/` as versioned modules. Every prompt exports a
 `PROMPT_VERSION`, and the AI client retries only transient failures such as
 rate limits, server errors and network interruptions.
 
-## 🎬 Demo Video
+## 🎬 Demo Videos
 
-A full walkthrough of the adopter flow, the AI assistant and the admin panel:
+Two walkthroughs demonstrate the responsive platform on web and mobile:
 
-[![Watch the demo on YouTube](https://img.shields.io/badge/YouTube-Watch_the_demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/xPZo9AKaSOs)
+| Platform | Video |
+|---|---|
+| Web | [![Watch the web demo on YouTube](https://img.shields.io/badge/YouTube-Web_demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/xPZo9AKaSOs) |
+| Mobile | [![Watch the mobile demo on YouTube](https://img.shields.io/badge/YouTube-Mobile_demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/shorts/lyNQPfH8UwA) |
 
 ## 🧪 Testing and Quality
 
